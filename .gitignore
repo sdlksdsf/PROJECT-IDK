@@ -1,0 +1,26 @@
+# Generated ABI stubs for bpy — rebuild with tools/3d/build_stubs.py
+tools/3d/libstubs/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Vendored upstream clones used for research; re-clone rather than store
+research/
+
+# Blender frame sequences. 66 frames x ~1.6 MB would dominate the repo, and the
+# sequence is exactly reproducible from tools/3d/render_sting.py (seeded render).
+# The hero frame is kept so the hook frame is always inspectable.
+videos/*/assets/3d/**/frame_*.png
+!videos/*/assets/3d/**/frame_0001.png
+videos/*/assets/3d/probe/
+
+# Intermediate render artefacts. timeline.json and captions.ass are kept: they are
+# the frame-exact EDL and are small. The composited MP4 is kept.
+videos/*/build/seg_*.mp4
+videos/*/build/video_silent.mp4
+videos/*/build/audio.wav
+
+# per-frame QC grabs
+videos/*/build/qc/

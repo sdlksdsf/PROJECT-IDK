@@ -1,0 +1,187 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,DejaVu Sans,74,&HFFFFFF,&HFFFFFF,&H00101820,&H78000000,-1,0,0,0,100,100,0.4,0,1,6,4,2,70,70,470,1
+Style: Card,DejaVu Sans,92,&HFFFFFF,&HFFFFFF,&H00101820,&H78000000,-1,0,0,0,100,100,1.5,0,1,7,0,5,60,60,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.12,0:00:00.68,Cap,,0,0,0,,{\fad(45,35)}{\c&H40B0FF}Dopamine{\c&HFFFFFF}\Nisn't
+Dialogue: 1,0:00:00.68,0:00:01.09,Cap,,0,0,0,,{\fad(45,35)}Dopamine\N{\c&H40B0FF}isn't{\c&HFFFFFF}
+Dialogue: 1,0:00:01.03,0:00:01.72,Cap,,0,0,0,,{\fad(45,35)}{\c&H40B0FF}pleasure.{\c&HFFFFFF}
+Dialogue: 1,0:00:01.66,0:00:01.94,Cap,,0,0,0,,{\fad(45,35)}{\c&H40B0FF}It's{\c&HFFFFFF}\Nwanting.
+Dialogue: 1,0:00:01.94,0:00:02.56,Cap,,0,0,0,,{\fad(45,35)}It's\N{\c&H40B0FF}wanting.{\c&HFFFFFF}
+Dialogue: 1,0:00:02.91,0:00:03.13,Cap,,0,0,0,,{\fad(45,35)}{\c&H40B0FF}And{\c&HFFFFFF}\Nthat one
+Dialogue: 1,0:00:03.13,0:00:03.43,Cap,,0,0,0,,{\fad(45,35)}And\N{\c&H40B0FF}that{\c&HFFFFFF} one
+Dialogue: 1,0:00:03.43,0:00:03.72,Cap,,0,0,0,,{\fad(45,35)}And that\N{\c&H40B0FF}one{\c&HFFFFFF}
+Dialogue: 1,0:00:03.66,0:00:04.11,Cap,,0,0,0,,{\fad(45,35)}{\c&H40B0FF}mix-up{\c&HFFFFFF}\Nis exactly
+Dialogue: 1,0:00:04.11,0:00:04.26,Cap,,0,0,0,,{\fad(45,35)}mix-up\N{\c&H40B0FF}is{\c&HFFFFFF} exactly
+Dialogue: 1,0:00:04.26,0:00:04.84,Cap,,0,0,0,,{\fad(45,35)}mix-up is\N{\c&H40B0FF}exactly{\c&HFFFFFF}
+Dialogue: 1,0:00:04.78,0:00:05.00,Cap,,0,0,0,,{\fad(45,35)}{\c&H40B0FF}why{\c&HFFFFFF}\Nyou can't
+Dialogue: 1,0:00:05.00,0:00:05.23,Cap,,0,0,0,,{\fad(45,35)}why\N{\c&H40B0FF}you{\c&HFFFFFF} can't
+Dialogue: 1,0:00:05.23,0:00:05.66,Cap,,0,0,0,,{\fad(45,35)}why you\N{\c&H40B0FF}can't{\c&HFFFFFF}
+Dialogue: 1,0:00:05.60,0:00:05.90,Cap,,0,0,0,,{\fad(45,35)}{\c&H40B0FF}stop{\c&HFFFFFF}\Nscrolling.
+Dialogue: 1,0:00:05.90,0:00:06.71,Cap,,0,0,0,,{\fad(45,35)}stop\N{\c&H40B0FF}scrolling.{\c&HFFFFFF}
+Dialogue: 1,0:00:06.76,0:00:07.13,Cap,,0,0,0,,{\fad(45,35)}{\c&H40B0FF}Three{\c&HFFFFFF}\Nways your
+Dialogue: 1,0:00:07.13,0:00:07.43,Cap,,0,0,0,,{\fad(45,35)}Three\N{\c&H40B0FF}ways{\c&HFFFFFF} your
+Dialogue: 1,0:00:07.43,0:00:07.79,Cap,,0,0,0,,{\fad(45,35)}Three ways\N{\c&H40B0FF}your{\c&HFFFFFF}
+Dialogue: 1,0:00:07.73,0:00:08.03,Cap,,0,0,0,,{\fad(45,35)}{\c&H40B0FF}feed{\c&HFFFFFF}\Nuses it.
+Dialogue: 1,0:00:08.03,0:00:08.32,Cap,,0,0,0,,{\fad(45,35)}feed\N{\c&H40B0FF}uses{\c&HFFFFFF} it.
+Dialogue: 1,0:00:08.32,0:00:08.61,Cap,,0,0,0,,{\fad(45,35)}feed uses\N{\c&H40B0FF}it.{\c&HFFFFFF}
+Dialogue: 1,0:00:08.55,0:00:08.77,Cap,,0,0,0,,{\fad(45,35)}{\c&H40B0FF}The{\c&HFFFFFF}\Nthird one's
+Dialogue: 1,0:00:08.77,0:00:09.14,Cap,,0,0,0,,{\fad(45,35)}The\N{\c&H40B0FF}third{\c&HFFFFFF} one's
+Dialogue: 1,0:00:09.14,0:00:09.58,Cap,,0,0,0,,{\fad(45,35)}The third\N{\c&H40B0FF}one's{\c&HFFFFFF}
+Dialogue: 1,0:00:09.52,0:00:09.74,Cap,,0,0,0,,{\fad(45,35)}{\c&H40B0FF}the{\c&HFFFFFF}\Ntrap.
+Dialogue: 1,0:00:09.74,0:00:10.17,Cap,,0,0,0,,{\fad(45,35)}the\N{\c&H40B0FF}trap.{\c&HFFFFFF}
+Dialogue: 1,0:00:10.37,0:00:10.72,Cap,,0,0,0,,{\fad(45,35)}{\c&H40B0FF}One.{\c&HFFFFFF}
+Dialogue: 1,0:00:10.66,0:00:11.04,Cap,,0,0,0,,{\fad(45,35)}{\c&H40B0FF}Every{\c&HFFFFFF}\Nswipe is
+Dialogue: 1,0:00:11.04,0:00:11.41,Cap,,0,0,0,,{\fad(45,35)}Every\N{\c&H40B0FF}swipe{\c&HFFFFFF} is
+Dialogue: 1,0:00:11.41,0:00:11.62,Cap,,0,0,0,,{\fad(45,35)}Every swipe\N{\c&H40B0FF}is{\c&HFFFFFF}
+Dialogue: 1,0:00:11.56,0:00:11.71,Cap,,0,0,0,,{\fad(45,35)}{\c&H40B0FF}a{\c&HFFFFFF}\Npull on
+Dialogue: 1,0:00:11.71,0:00:12.01,Cap,,0,0,0,,{\fad(45,35)}a\N{\c&H40B0FF}pull{\c&HFFFFFF} on
+Dialogue: 1,0:00:12.01,0:00:12.22,Cap,,0,0,0,,{\fad(45,35)}a pull\N{\c&H40B0FF}on{\c&HFFFFFF}
+Dialogue: 1,0:00:12.16,0:00:12.31,Cap,,0,0,0,,{\fad(45,35)}{\c&H40B0FF}a{\c&HFFFFFF}\Nlever.
+Dialogue: 1,0:00:12.31,0:00:12.82,Cap,,0,0,0,,{\fad(45,35)}a\N{\c&H40B0FF}lever.{\c&HFFFFFF}
+Dialogue: 1,0:00:12.76,0:00:13.43,Cap,,0,0,0,,{\fad(45,35)}{\c&H40B0FF}Sometimes{\c&HFFFFFF}\Nnothing.
+Dialogue: 1,0:00:13.43,0:00:14.09,Cap,,0,0,0,,{\fad(45,35)}Sometimes\N{\c&H40B0FF}nothing.{\c&HFFFFFF}
+Dialogue: 1,0:00:14.03,0:00:14.70,Cap,,0,0,0,,{\fad(45,35)}{\c&H40B0FF}Sometimes{\c&HFFFFFF}\Ngold.
+Dialogue: 1,0:00:14.70,0:00:15.13,Cap,,0,0,0,,{\fad(45,35)}Sometimes\N{\c&H40B0FF}gold.{\c&HFFFFFF}
+Dialogue: 1,0:00:15.07,0:00:15.37,Cap,,0,0,0,,{\fad(45,35)}{\c&H40B0FF}Your{\c&HFFFFFF}\Nbrain can't
+Dialogue: 1,0:00:15.37,0:00:15.75,Cap,,0,0,0,,{\fad(45,35)}Your\N{\c&H40B0FF}brain{\c&HFFFFFF} can't
+Dialogue: 1,0:00:15.75,0:00:16.18,Cap,,0,0,0,,{\fad(45,35)}Your brain\N{\c&H40B0FF}can't{\c&HFFFFFF}
+Dialogue: 1,0:00:16.12,0:00:16.64,Cap,,0,0,0,,{\fad(45,35)}{\c&H40B0FF}predict{\c&HFFFFFF}\Nthe
+Dialogue: 1,0:00:16.64,0:00:16.93,Cap,,0,0,0,,{\fad(45,35)}predict\N{\c&H40B0FF}the{\c&HFFFFFF}
+Dialogue: 1,0:00:16.87,0:00:17.39,Cap,,0,0,0,,{\fad(45,35)}{\c&H40B0FF}reward,{\c&HFFFFFF}\Nso it
+Dialogue: 1,0:00:17.39,0:00:17.54,Cap,,0,0,0,,{\fad(45,35)}reward,\N{\c&H40B0FF}so{\c&HFFFFFF} it
+Dialogue: 1,0:00:17.54,0:00:17.75,Cap,,0,0,0,,{\fad(45,35)}reward, so\N{\c&H40B0FF}it{\c&HFFFFFF}
+Dialogue: 1,0:00:17.69,0:00:18.06,Cap,,0,0,0,,{\fad(45,35)}{\c&H40B0FF}can't{\c&HFFFFFF}\Nstop
+Dialogue: 1,0:00:18.06,0:00:18.42,Cap,,0,0,0,,{\fad(45,35)}can't\N{\c&H40B0FF}stop{\c&HFFFFFF}
+Dialogue: 1,0:00:18.36,0:00:19.02,Cap,,0,0,0,,{\fad(45,35)}{\c&H40B0FF}looking.{\c&HFFFFFF}
+Dialogue: 1,0:00:18.96,0:00:19.41,Cap,,0,0,0,,{\fad(45,35)}{\c&H40B0FF}That's{\c&HFFFFFF}\Na slot
+Dialogue: 1,0:00:19.41,0:00:19.56,Cap,,0,0,0,,{\fad(45,35)}That's\N{\c&H40B0FF}a{\c&HFFFFFF} slot
+Dialogue: 1,0:00:19.56,0:00:19.92,Cap,,0,0,0,,{\fad(45,35)}That's a\N{\c&H40B0FF}slot{\c&HFFFFFF}
+Dialogue: 1,0:00:19.86,0:00:20.52,Cap,,0,0,0,,{\fad(45,35)}{\c&H40B0FF}machine.{\c&HFFFFFF}
+Dialogue: 1,0:00:20.46,0:00:20.90,Cap,,0,0,0,,{\fad(45,35)}{\c&H40B0FF}You're{\c&HFFFFFF}\Nholding it.
+Dialogue: 1,0:00:20.90,0:00:21.43,Cap,,0,0,0,,{\fad(45,35)}You're\N{\c&H40B0FF}holding{\c&HFFFFFF} it.
+Dialogue: 1,0:00:21.43,0:00:21.71,Cap,,0,0,0,,{\fad(45,35)}You're holding\N{\c&H40B0FF}it.{\c&HFFFFFF}
+Dialogue: 1,0:00:21.69,0:00:22.09,Cap,,0,0,0,,{\fad(45,35)}{\c&H40B0FF}Two.{\c&HFFFFFF}
+Dialogue: 1,0:00:22.03,0:00:22.62,Cap,,0,0,0,,{\fad(45,35)}{\c&H40B0FF}Outrage{\c&HFFFFFF}\Nisn't a
+Dialogue: 1,0:00:22.62,0:00:23.05,Cap,,0,0,0,,{\fad(45,35)}Outrage\N{\c&H40B0FF}isn't{\c&HFFFFFF} a
+Dialogue: 1,0:00:23.05,0:00:23.28,Cap,,0,0,0,,{\fad(45,35)}Outrage isn't\N{\c&H40B0FF}a{\c&HFFFFFF}
+Dialogue: 1,0:00:23.22,0:00:23.47,Cap,,0,0,0,,{\fad(45,35)}{\c&H40B0FF}bug{\c&HFFFFFF}\Nin the
+Dialogue: 1,0:00:23.47,0:00:23.64,Cap,,0,0,0,,{\fad(45,35)}bug\N{\c&H40B0FF}in{\c&HFFFFFF} the
+Dialogue: 1,0:00:23.64,0:00:23.96,Cap,,0,0,0,,{\fad(45,35)}bug in\N{\c&H40B0FF}the{\c&HFFFFFF}
+Dialogue: 1,0:00:23.90,0:00:24.81,Cap,,0,0,0,,{\fad(45,35)}{\c&H40B0FF}algorithm.{\c&HFFFFFF}
+Dialogue: 1,0:00:24.75,0:00:25.09,Cap,,0,0,0,,{\fad(45,35)}{\c&H40B0FF}It's{\c&HFFFFFF}\Na feature
+Dialogue: 1,0:00:25.09,0:00:25.26,Cap,,0,0,0,,{\fad(45,35)}It's\N{\c&H40B0FF}a{\c&HFFFFFF} feature
+Dialogue: 1,0:00:25.26,0:00:25.91,Cap,,0,0,0,,{\fad(45,35)}It's a\N{\c&H40B0FF}feature{\c&HFFFFFF}
+Dialogue: 1,0:00:25.85,0:00:26.02,Cap,,0,0,0,,{\fad(45,35)}{\c&H40B0FF}in{\c&HFFFFFF}\Nyou.
+Dialogue: 1,0:00:26.02,0:00:26.42,Cap,,0,0,0,,{\fad(45,35)}in\N{\c&H40B0FF}you.{\c&HFFFFFF}
+Dialogue: 1,0:00:26.36,0:00:26.53,Cap,,0,0,0,,{\fad(45,35)}{\c&H40B0FF}A{\c&HFFFFFF}\Nthreat feels
+Dialogue: 1,0:00:26.53,0:00:27.04,Cap,,0,0,0,,{\fad(45,35)}A\N{\c&H40B0FF}threat{\c&HFFFFFF} feels
+Dialogue: 1,0:00:27.04,0:00:27.52,Cap,,0,0,0,,{\fad(45,35)}A threat\N{\c&H40B0FF}feels{\c&HFFFFFF}
+Dialogue: 1,0:00:27.46,0:00:27.72,Cap,,0,0,0,,{\fad(45,35)}{\c&H40B0FF}far{\c&HFFFFFF}\Nmore important
+Dialogue: 1,0:00:27.72,0:00:28.06,Cap,,0,0,0,,{\fad(45,35)}far\N{\c&H40B0FF}more{\c&HFFFFFF} important
+Dialogue: 1,0:00:28.06,0:00:28.88,Cap,,0,0,0,,{\fad(45,35)}far more\N{\c&H40B0FF}important{\c&HFFFFFF}
+Dialogue: 1,0:00:28.82,0:00:29.16,Cap,,0,0,0,,{\fad(45,35)}{\c&H40B0FF}than{\c&HFFFFFF}\Na gift.
+Dialogue: 1,0:00:29.16,0:00:29.33,Cap,,0,0,0,,{\fad(45,35)}than\N{\c&H40B0FF}a{\c&HFFFFFF} gift.
+Dialogue: 1,0:00:29.33,0:00:29.82,Cap,,0,0,0,,{\fad(45,35)}than a\N{\c&H40B0FF}gift.{\c&HFFFFFF}
+Dialogue: 1,0:00:29.76,0:00:30.35,Cap,,0,0,0,,{\fad(45,35)}{\c&H40B0FF}Angrier{\c&HFFFFFF}\Npost,
+Dialogue: 1,0:00:30.35,0:00:30.84,Cap,,0,0,0,,{\fad(45,35)}Angrier\N{\c&H40B0FF}post,{\c&HFFFFFF}
+Dialogue: 1,0:00:30.78,0:00:31.29,Cap,,0,0,0,,{\fad(45,35)}{\c&H40B0FF}longer{\c&HFFFFFF}\Nyou stay.
+Dialogue: 1,0:00:31.29,0:00:31.54,Cap,,0,0,0,,{\fad(45,35)}longer\N{\c&H40B0FF}you{\c&HFFFFFF} stay.
+Dialogue: 1,0:00:31.54,0:00:32.03,Cap,,0,0,0,,{\fad(45,35)}longer you\N{\c&H40B0FF}stay.{\c&HFFFFFF}
+Dialogue: 1,0:00:32.14,0:00:32.71,Cap,,0,0,0,,{\fad(45,35)}{\c&H40B0FF}Three.{\c&HFFFFFF}
+Dialogue: 1,0:00:32.65,0:00:33.07,Cap,,0,0,0,,{\fad(45,35)}{\c&H40B0FF}Every{\c&HFFFFFF}\Nunfinished
+Dialogue: 1,0:00:33.07,0:00:33.97,Cap,,0,0,0,,{\fad(45,35)}Every\N{\c&H40B0FF}unfinished{\c&HFFFFFF}
+Dialogue: 1,0:00:33.91,0:00:34.34,Cap,,0,0,0,,{\fad(45,35)}{\c&H40B0FF}story{\c&HFFFFFF}\Nis a
+Dialogue: 1,0:00:34.34,0:00:34.51,Cap,,0,0,0,,{\fad(45,35)}story\N{\c&H40B0FF}is{\c&HFFFFFF} a
+Dialogue: 1,0:00:34.51,0:00:34.73,Cap,,0,0,0,,{\fad(45,35)}story is\N{\c&H40B0FF}a{\c&HFFFFFF}
+Dialogue: 1,0:00:34.67,0:00:35.01,Cap,,0,0,0,,{\fad(45,35)}{\c&H40B0FF}debt{\c&HFFFFFF}\Nyour brain
+Dialogue: 1,0:00:35.01,0:00:35.35,Cap,,0,0,0,,{\fad(45,35)}debt\N{\c&H40B0FF}your{\c&HFFFFFF} brain
+Dialogue: 1,0:00:35.35,0:00:35.83,Cap,,0,0,0,,{\fad(45,35)}debt your\N{\c&H40B0FF}brain{\c&HFFFFFF}
+Dialogue: 1,0:00:35.77,0:00:36.20,Cap,,0,0,0,,{\fad(45,35)}{\c&H40B0FF}wants{\c&HFFFFFF}\Npaid.
+Dialogue: 1,0:00:36.20,0:00:36.68,Cap,,0,0,0,,{\fad(45,35)}wants\N{\c&H40B0FF}paid.{\c&HFFFFFF}
+Dialogue: 1,0:00:36.62,0:00:37.12,Cap,,0,0,0,,{\fad(45,35)}{\c&H40B0FF}That's{\c&HFFFFFF}\Nwhy just
+Dialogue: 1,0:00:37.12,0:00:37.38,Cap,,0,0,0,,{\fad(45,35)}That's\N{\c&H40B0FF}why{\c&HFFFFFF} just
+Dialogue: 1,0:00:37.38,0:00:37.78,Cap,,0,0,0,,{\fad(45,35)}That's why\N{\c&H40B0FF}just{\c&HFFFFFF}
+Dialogue: 1,0:00:37.72,0:00:38.39,Cap,,0,0,0,,{\fad(45,35)}{\c&H40B0FF}checking{\c&HFFFFFF}\Nturns
+Dialogue: 1,0:00:38.39,0:00:38.87,Cap,,0,0,0,,{\fad(45,35)}checking\N{\c&H40B0FF}turns{\c&HFFFFFF}
+Dialogue: 1,0:00:38.81,0:00:39.15,Cap,,0,0,0,,{\fad(45,35)}{\c&H40B0FF}into{\c&HFFFFFF}\Nan hour.
+Dialogue: 1,0:00:39.15,0:00:39.32,Cap,,0,0,0,,{\fad(45,35)}into\N{\c&H40B0FF}an{\c&HFFFFFF} hour.
+Dialogue: 1,0:00:39.32,0:00:39.80,Cap,,0,0,0,,{\fad(45,35)}into an\N{\c&H40B0FF}hour.{\c&HFFFFFF}
+Dialogue: 1,0:00:39.74,0:00:40.00,Cap,,0,0,0,,{\fad(45,35)}{\c&H40B0FF}The{\c&HFFFFFF}\Nloop never
+Dialogue: 1,0:00:40.00,0:00:40.33,Cap,,0,0,0,,{\fad(45,35)}The\N{\c&H40B0FF}loop{\c&HFFFFFF} never
+Dialogue: 1,0:00:40.33,0:00:40.82,Cap,,0,0,0,,{\fad(45,35)}The loop\N{\c&H40B0FF}never{\c&HFFFFFF}
+Dialogue: 1,0:00:40.76,0:00:41.41,Cap,,0,0,0,,{\fad(45,35)}{\c&H40B0FF}closes.{\c&HFFFFFF}
+Dialogue: 1,0:00:41.35,0:00:41.52,Cap,,0,0,0,,{\fad(45,35)}{\c&H40B0FF}So{\c&HFFFFFF}\Nneither do
+Dialogue: 1,0:00:41.52,0:00:42.11,Cap,,0,0,0,,{\fad(45,35)}So\N{\c&H40B0FF}neither{\c&HFFFFFF} do
+Dialogue: 1,0:00:42.11,0:00:42.34,Cap,,0,0,0,,{\fad(45,35)}So neither\N{\c&H40B0FF}do{\c&HFFFFFF}
+Dialogue: 1,0:00:42.28,0:00:42.68,Cap,,0,0,0,,{\fad(45,35)}{\c&H40B0FF}you.{\c&HFFFFFF}
+Dialogue: 1,0:00:42.84,0:00:43.55,Cap,,0,0,0,,{\fad(45,35)}{\c&H40B0FF}Willpower{\c&HFFFFFF}\Nwas
+Dialogue: 1,0:00:43.55,0:00:43.85,Cap,,0,0,0,,{\fad(45,35)}Willpower\N{\c&H40B0FF}was{\c&HFFFFFF}
+Dialogue: 1,0:00:43.79,0:00:44.19,Cap,,0,0,0,,{\fad(45,35)}{\c&H40B0FF}never{\c&HFFFFFF}\Ngoing to
+Dialogue: 1,0:00:44.19,0:00:44.58,Cap,,0,0,0,,{\fad(45,35)}never\N{\c&H40B0FF}going{\c&HFFFFFF} to
+Dialogue: 1,0:00:44.58,0:00:44.80,Cap,,0,0,0,,{\fad(45,35)}never going\N{\c&H40B0FF}to{\c&HFFFFFF}
+Dialogue: 1,0:00:44.74,0:00:45.19,Cap,,0,0,0,,{\fad(45,35)}{\c&H40B0FF}work.{\c&HFFFFFF}
+Dialogue: 1,0:00:45.13,0:00:45.37,Cap,,0,0,0,,{\fad(45,35)}{\c&H40B0FF}You{\c&HFFFFFF}\Ncan't out-will
+Dialogue: 1,0:00:45.37,0:00:45.77,Cap,,0,0,0,,{\fad(45,35)}You\N{\c&H40B0FF}can't{\c&HFFFFFF} out-will
+Dialogue: 1,0:00:45.77,0:00:46.46,Cap,,0,0,0,,{\fad(45,35)}You can't\N{\c&H40B0FF}out-will{\c&HFFFFFF}
+Dialogue: 1,0:00:46.40,0:00:46.56,Cap,,0,0,0,,{\fad(45,35)}{\c&H40B0FF}a{\c&HFFFFFF}\Nslot machine.
+Dialogue: 1,0:00:46.56,0:00:46.87,Cap,,0,0,0,,{\fad(45,35)}a\N{\c&H40B0FF}slot{\c&HFFFFFF} machine.
+Dialogue: 1,0:00:46.87,0:00:47.56,Cap,,0,0,0,,{\fad(45,35)}a slot\N{\c&H40B0FF}machine.{\c&HFFFFFF}
+Dialogue: 1,0:00:47.50,0:00:47.74,Cap,,0,0,0,,{\fad(45,35)}{\c&H40B0FF}But{\c&HFFFFFF}\Nyou can
+Dialogue: 1,0:00:47.74,0:00:47.98,Cap,,0,0,0,,{\fad(45,35)}But\N{\c&H40B0FF}you{\c&HFFFFFF} can
+Dialogue: 1,0:00:47.98,0:00:48.27,Cap,,0,0,0,,{\fad(45,35)}But you\N{\c&H40B0FF}can{\c&HFFFFFF}
+Dialogue: 1,0:00:48.21,0:00:48.69,Cap,,0,0,0,,{\fad(45,35)}{\c&H40B0FF}refuse{\c&HFFFFFF}\Nto pull.
+Dialogue: 1,0:00:48.69,0:00:48.85,Cap,,0,0,0,,{\fad(45,35)}refuse\N{\c&H40B0FF}to{\c&HFFFFFF} pull.
+Dialogue: 1,0:00:48.85,0:00:49.30,Cap,,0,0,0,,{\fad(45,35)}refuse to\N{\c&H40B0FF}pull.{\c&HFFFFFF}
+Dialogue: 1,0:00:49.24,0:00:49.56,Cap,,0,0,0,,{\fad(45,35)}{\c&H40B0FF}Pick{\c&HFFFFFF}\Na number
+Dialogue: 1,0:00:49.56,0:00:49.72,Cap,,0,0,0,,{\fad(45,35)}Pick\N{\c&H40B0FF}a{\c&HFFFFFF} number
+Dialogue: 1,0:00:49.72,0:00:50.25,Cap,,0,0,0,,{\fad(45,35)}Pick a\N{\c&H40B0FF}number{\c&HFFFFFF}
+Dialogue: 1,0:00:50.19,0:00:50.66,Cap,,0,0,0,,{\fad(45,35)}{\c&H40B0FF}before{\c&HFFFFFF}\Nyou open
+Dialogue: 1,0:00:50.66,0:00:50.90,Cap,,0,0,0,,{\fad(45,35)}before\N{\c&H40B0FF}you{\c&HFFFFFF} open
+Dialogue: 1,0:00:50.90,0:00:51.28,Cap,,0,0,0,,{\fad(45,35)}before you\N{\c&H40B0FF}open{\c&HFFFFFF}
+Dialogue: 1,0:00:51.22,0:00:51.45,Cap,,0,0,0,,{\fad(45,35)}{\c&H40B0FF}the{\c&HFFFFFF}\Napp.
+Dialogue: 1,0:00:51.45,0:00:51.83,Cap,,0,0,0,,{\fad(45,35)}the\N{\c&H40B0FF}app.{\c&HFFFFFF}
+Dialogue: 1,0:00:51.77,0:00:52.16,Cap,,0,0,0,,{\fad(45,35)}{\c&H40B0FF}Three{\c&HFFFFFF}\Nposts.
+Dialogue: 1,0:00:52.16,0:00:52.70,Cap,,0,0,0,,{\fad(45,35)}Three\N{\c&H40B0FF}posts.{\c&HFFFFFF}
+Dialogue: 1,0:00:52.64,0:00:52.95,Cap,,0,0,0,,{\fad(45,35)}{\c&H40B0FF}Then{\c&HFFFFFF}\Nstop.
+Dialogue: 1,0:00:52.95,0:00:53.41,Cap,,0,0,0,,{\fad(45,35)}Then\N{\c&H40B0FF}stop.{\c&HFFFFFF}
+Dialogue: 1,0:00:53.48,0:00:53.82,Cap,,0,0,0,,{\fad(45,35)}{\c&H40B0FF}That's{\c&HFFFFFF}\Nwhy you're
+Dialogue: 1,0:00:53.82,0:00:53.98,Cap,,0,0,0,,{\fad(45,35)}That's\N{\c&H40B0FF}why{\c&HFFFFFF} you're
+Dialogue: 1,0:00:53.98,0:00:54.38,Cap,,0,0,0,,{\fad(45,35)}That's why\N{\c&H40B0FF}you're{\c&HFFFFFF}
+Dialogue: 1,0:00:54.32,0:00:54.60,Cap,,0,0,0,,{\fad(45,35)}{\c&H40B0FF}still{\c&HFFFFFF}\Nhere.
+Dialogue: 1,0:00:54.60,0:00:54.94,Cap,,0,0,0,,{\fad(45,35)}still\N{\c&H40B0FF}here.{\c&HFFFFFF}
+Dialogue: 1,0:00:54.88,0:00:55.11,Cap,,0,0,0,,{\fad(45,35)}{\c&H40B0FF}Save{\c&HFFFFFF}\Nthis for
+Dialogue: 1,0:00:55.11,0:00:55.33,Cap,,0,0,0,,{\fad(45,35)}Save\N{\c&H40B0FF}this{\c&HFFFFFF} for
+Dialogue: 1,0:00:55.33,0:00:55.56,Cap,,0,0,0,,{\fad(45,35)}Save this\N{\c&H40B0FF}for{\c&HFFFFFF}
+Dialogue: 1,0:00:55.50,0:00:55.67,Cap,,0,0,0,,{\fad(45,35)}{\c&H40B0FF}the{\c&HFFFFFF}\Nnext time
+Dialogue: 1,0:00:55.67,0:00:55.89,Cap,,0,0,0,,{\fad(45,35)}the\N{\c&H40B0FF}next{\c&HFFFFFF} time
+Dialogue: 1,0:00:55.89,0:00:56.18,Cap,,0,0,0,,{\fad(45,35)}the next\N{\c&H40B0FF}time{\c&HFFFFFF}
+Dialogue: 1,0:00:56.12,0:00:56.28,Cap,,0,0,0,,{\fad(45,35)}{\c&H40B0FF}you{\c&HFFFFFF}\Ncatch
+Dialogue: 1,0:00:56.28,0:00:56.63,Cap,,0,0,0,,{\fad(45,35)}you\N{\c&H40B0FF}catch{\c&HFFFFFF}
+Dialogue: 1,0:00:56.57,0:00:57.13,Cap,,0,0,0,,{\fad(45,35)}{\c&H40B0FF}yourself.{\c&HFFFFFF}
+Dialogue: 2,0:00:04.78,0:00:06.85,Card,,0,0,0,,{\an5\pos(540,690)\fad(90,140)\c&H40B0FF}{\fs82}WHY YOU CAN'T STOP
+Dialogue: 2,0:00:06.64,0:00:08.54,Card,,0,0,0,,{\an5\pos(540,690)\fad(90,140)\c&H40B0FF}{\fs96}3 WAYS
+Dialogue: 2,0:00:08.53,0:00:10.42,Card,,0,0,0,,{\an5\pos(540,690)\fad(90,140)\c&H40B0FF}{\fs70}THE 3RD IS THE TRAP
+Dialogue: 2,0:00:10.25,0:00:12.80,Card,,0,0,0,,{\an5\pos(540,690)\fad(90,140)\c&H40B0FF}{\fs70}1. THE SLOT MACHINE
+Dialogue: 2,0:00:16.02,0:00:18.57,Card,,0,0,0,,{\an5\pos(540,690)\fad(90,140)\c&H40B0FF}{\fs82}SOMETIMES GOLD
+Dialogue: 2,0:00:21.63,0:00:24.18,Card,,0,0,0,,{\an5\pos(540,690)\fad(90,140)\c&H40B0FF}{\fs82}2. NEGATIVITY BIAS
+Dialogue: 2,0:00:24.23,0:00:26.78,Card,,0,0,0,,{\an5\pos(540,690)\fad(90,140)\c&H40B0FF}{\fs70}IT'S A FEATURE IN YOU
+Dialogue: 2,0:00:26.83,0:00:29.38,Card,,0,0,0,,{\an5\pos(540,690)\fad(90,140)\c&H40B0FF}{\fs96}THREAT > GIFT
+Dialogue: 2,0:00:31.87,0:00:34.42,Card,,0,0,0,,{\an5\pos(540,690)\fad(90,140)\c&H40B0FF}{\fs82}3. THE OPEN LOOP
+Dialogue: 2,0:00:34.59,0:00:37.14,Card,,0,0,0,,{\an5\pos(540,690)\fad(90,140)\c&H40B0FF}{\fs96}JUST CHECKING
+Dialogue: 2,0:00:37.32,0:00:39.87,Card,,0,0,0,,{\an5\pos(540,690)\fad(90,140)\c&H40B0FF}{\fs70}THE LOOP NEVER CLOSES
+Dialogue: 2,0:00:42.77,0:00:45.32,Card,,0,0,0,,{\an5\pos(540,690)\fad(90,140)\c&H40B0FF}{\fs82}WILLPOWER LOSES
+Dialogue: 2,0:00:48.09,0:00:50.64,Card,,0,0,0,,{\an5\pos(540,690)\fad(90,140)\c&H40B0FF}{\fs96}PICK A NUMBER
+Dialogue: 2,0:00:50.75,0:00:53.30,Card,,0,0,0,,{\an5\pos(540,690)\fad(90,140)\c&H40B0FF}{\fs70}THREE POSTS.\NTHEN STOP.
+Dialogue: 2,0:00:53.41,0:00:54.71,Card,,0,0,0,,{\an5\pos(540,690)\fad(90,140)\c&H40B0FF}{\fs96}STILL HERE.
+Dialogue: 2,0:00:55.79,0:00:57.09,Card,,0,0,0,,{\an5\pos(540,690)\fad(90,140)\c&H40B0FF}{\fs96}SAVE THIS

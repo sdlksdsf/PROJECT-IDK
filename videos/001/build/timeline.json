@@ -1,0 +1,506 @@
+{
+  "project": "001",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "total_duration": 57.092,
+  "shots": [
+    {
+      "beat": "b1",
+      "index": 0,
+      "src": "3dseq:assets/3d/title",
+      "motion": "none",
+      "card": null,
+      "sfx": "impact",
+      "dur": 2.2,
+      "transition_in": null,
+      "start": 0.0,
+      "end": 2.2,
+      "xfade": null
+    },
+    {
+      "beat": "b1",
+      "index": 1,
+      "src": "img:assets/raw/01_hook_face.png",
+      "motion": "zoom_in",
+      "card": null,
+      "sfx": "whoosh",
+      "dur": 0.6,
+      "transition_in": "cut",
+      "xfade": {
+        "type": "fade",
+        "dur": 0.06
+      },
+      "start": 2.14,
+      "end": 2.74
+    },
+    {
+      "beat": "b2",
+      "index": 0,
+      "src": "img:assets/raw/01_hook_face.png",
+      "motion": "zoom_in_slow",
+      "card": null,
+      "sfx": "none",
+      "dur": 2.114,
+      "transition_in": "cut",
+      "xfade": {
+        "type": "fade",
+        "dur": 0.06
+      },
+      "start": 2.68,
+      "end": 4.794
+    },
+    {
+      "beat": "b2",
+      "index": 1,
+      "src": "img:assets/raw/03_infinite_feed.png",
+      "motion": "pan_down",
+      "card": "WHY YOU CAN'T STOP",
+      "sfx": "whoosh",
+      "dur": 2.114,
+      "transition_in": "cut",
+      "xfade": {
+        "type": "fade",
+        "dur": 0.06
+      },
+      "start": 4.734,
+      "end": 6.848
+    },
+    {
+      "beat": "b3",
+      "index": 0,
+      "src": "img:assets/raw/03_infinite_feed.png",
+      "motion": "pan_up",
+      "card": "3 WAYS",
+      "sfx": "whoosh",
+      "dur": 1.948,
+      "transition_in": "smoothup",
+      "xfade": {
+        "type": "smoothup",
+        "dur": 0.26
+      },
+      "start": 6.588,
+      "end": 8.536
+    },
+    {
+      "beat": "b3",
+      "index": 1,
+      "src": "img:assets/raw/05_open_loop.png",
+      "motion": "zoom_in",
+      "card": "THE 3RD IS THE TRAP",
+      "sfx": "riser",
+      "dur": 1.948,
+      "transition_in": "cut",
+      "xfade": {
+        "type": "fade",
+        "dur": 0.06
+      },
+      "start": 8.476,
+      "end": 10.424
+    },
+    {
+      "beat": "b4",
+      "index": 0,
+      "src": "img:assets/raw/02_slot_lever.png",
+      "motion": "zoom_in",
+      "card": "1. THE SLOT MACHINE",
+      "sfx": "impact",
+      "dur": 2.943,
+      "transition_in": "zoomin",
+      "xfade": {
+        "type": "zoomin",
+        "dur": 0.22
+      },
+      "start": 10.204,
+      "end": 13.147
+    },
+    {
+      "beat": "b4",
+      "index": 1,
+      "src": "img:assets/raw/08_hand_on_lever.png",
+      "motion": "pan_up",
+      "card": null,
+      "sfx": "whoosh",
+      "dur": 2.943,
+      "transition_in": "cut",
+      "xfade": {
+        "type": "fade",
+        "dur": 0.06
+      },
+      "start": 13.087,
+      "end": 16.03
+    },
+    {
+      "beat": "b4",
+      "index": 2,
+      "src": "img:assets/raw/02_slot_lever.png",
+      "motion": "zoom_out",
+      "card": "SOMETIMES GOLD",
+      "sfx": "whoosh",
+      "dur": 2.943,
+      "transition_in": "cut",
+      "xfade": {
+        "type": "fade",
+        "dur": 0.06
+      },
+      "start": 15.97,
+      "end": 18.913
+    },
+    {
+      "beat": "b4",
+      "index": 3,
+      "src": "img:assets/raw/03_infinite_feed.png",
+      "motion": "pan_down",
+      "card": null,
+      "sfx": "whoosh",
+      "dur": 2.943,
+      "transition_in": "cut",
+      "xfade": {
+        "type": "fade",
+        "dur": 0.06
+      },
+      "start": 18.853,
+      "end": 21.796
+    },
+    {
+      "beat": "b5",
+      "index": 0,
+      "src": "img:assets/raw/04_outrage_beacon.png",
+      "motion": "zoom_in",
+      "card": "2. NEGATIVITY BIAS",
+      "sfx": "impact",
+      "dur": 2.66,
+      "transition_in": "zoomin",
+      "xfade": {
+        "type": "zoomin",
+        "dur": 0.22
+      },
+      "start": 21.576,
+      "end": 24.236
+    },
+    {
+      "beat": "b5",
+      "index": 1,
+      "src": "img:assets/raw/01_hook_face.png",
+      "motion": "pan_down",
+      "card": "IT'S A FEATURE IN YOU",
+      "sfx": "whoosh",
+      "dur": 2.66,
+      "transition_in": "cut",
+      "xfade": {
+        "type": "fade",
+        "dur": 0.06
+      },
+      "start": 24.176,
+      "end": 26.836
+    },
+    {
+      "beat": "b5",
+      "index": 2,
+      "src": "img:assets/raw/04_outrage_beacon.png",
+      "motion": "zoom_in_hard",
+      "card": "THREAT > GIFT",
+      "sfx": "impact",
+      "dur": 2.66,
+      "transition_in": "cut",
+      "xfade": {
+        "type": "fade",
+        "dur": 0.06
+      },
+      "start": 26.776,
+      "end": 29.436
+    },
+    {
+      "beat": "b5",
+      "index": 3,
+      "src": "img:assets/raw/08_hand_on_lever.png",
+      "motion": "pan_left",
+      "card": null,
+      "sfx": "whoosh",
+      "dur": 2.66,
+      "transition_in": "cut",
+      "xfade": {
+        "type": "fade",
+        "dur": 0.06
+      },
+      "start": 29.376,
+      "end": 32.036
+    },
+    {
+      "beat": "b6",
+      "index": 0,
+      "src": "img:assets/raw/05_open_loop.png",
+      "motion": "zoom_in",
+      "card": "3. THE OPEN LOOP",
+      "sfx": "impact",
+      "dur": 2.786,
+      "transition_in": "zoomin",
+      "xfade": {
+        "type": "zoomin",
+        "dur": 0.22
+      },
+      "start": 31.816,
+      "end": 34.602
+    },
+    {
+      "beat": "b6",
+      "index": 1,
+      "src": "img:assets/raw/03_infinite_feed.png",
+      "motion": "pan_up",
+      "card": "JUST CHECKING",
+      "sfx": "whoosh",
+      "dur": 2.786,
+      "transition_in": "cut",
+      "xfade": {
+        "type": "fade",
+        "dur": 0.06
+      },
+      "start": 34.542,
+      "end": 37.328
+    },
+    {
+      "beat": "b6",
+      "index": 2,
+      "src": "img:assets/raw/05_open_loop.png",
+      "motion": "zoom_out",
+      "card": "THE LOOP NEVER CLOSES",
+      "sfx": "riser",
+      "dur": 2.786,
+      "transition_in": "cut",
+      "xfade": {
+        "type": "fade",
+        "dur": 0.06
+      },
+      "start": 37.268,
+      "end": 40.054
+    },
+    {
+      "beat": "b6",
+      "index": 3,
+      "src": "img:assets/raw/06_phone_down.png",
+      "motion": "pan_down",
+      "card": null,
+      "sfx": "none",
+      "dur": 2.786,
+      "transition_in": "cut",
+      "xfade": {
+        "type": "fade",
+        "dur": 0.06
+      },
+      "start": 39.994,
+      "end": 42.78
+    },
+    {
+      "beat": "b7",
+      "index": 0,
+      "src": "img:assets/raw/08_hand_on_lever.png",
+      "motion": "zoom_in_slow",
+      "card": "WILLPOWER LOSES",
+      "sfx": "impact",
+      "dur": 2.719,
+      "transition_in": "cut",
+      "xfade": {
+        "type": "fade",
+        "dur": 0.06
+      },
+      "start": 42.72,
+      "end": 45.439
+    },
+    {
+      "beat": "b7",
+      "index": 1,
+      "src": "img:assets/raw/02_slot_lever.png",
+      "motion": "pan_right",
+      "card": null,
+      "sfx": "whoosh",
+      "dur": 2.719,
+      "transition_in": "cut",
+      "xfade": {
+        "type": "fade",
+        "dur": 0.06
+      },
+      "start": 45.379,
+      "end": 48.098
+    },
+    {
+      "beat": "b7",
+      "index": 2,
+      "src": "img:assets/raw/06_phone_down.png",
+      "motion": "zoom_in",
+      "card": "PICK A NUMBER",
+      "sfx": "impact",
+      "dur": 2.719,
+      "transition_in": "cut",
+      "xfade": {
+        "type": "fade",
+        "dur": 0.06
+      },
+      "start": 48.038,
+      "end": 50.757
+    },
+    {
+      "beat": "b7",
+      "index": 3,
+      "src": "img:assets/raw/07_calm_dawn.png",
+      "motion": "pan_up",
+      "card": "THREE POSTS. THEN STOP.",
+      "sfx": "whoosh",
+      "dur": 2.719,
+      "transition_in": "cut",
+      "xfade": {
+        "type": "fade",
+        "dur": 0.06
+      },
+      "start": 50.697,
+      "end": 53.416
+    },
+    {
+      "beat": "b8",
+      "index": 0,
+      "src": "img:assets/raw/01_hook_face.png",
+      "motion": "zoom_in_hard",
+      "card": "STILL HERE.",
+      "sfx": "impact",
+      "dur": 1.352,
+      "transition_in": "cut",
+      "xfade": {
+        "type": "fade",
+        "dur": 0.06
+      },
+      "start": 53.356,
+      "end": 54.708
+    },
+    {
+      "beat": "b8",
+      "index": 1,
+      "src": "img:assets/raw/07_calm_dawn.png",
+      "motion": "zoom_out",
+      "card": null,
+      "sfx": "none",
+      "dur": 1.352,
+      "transition_in": "cut",
+      "xfade": {
+        "type": "fade",
+        "dur": 0.06
+      },
+      "start": 54.648,
+      "end": 56.0
+    },
+    {
+      "beat": "b8",
+      "index": 2,
+      "src": "3dstill:assets/3d/title",
+      "motion": "none",
+      "card": "SAVE THIS",
+      "sfx": "riser",
+      "dur": 1.352,
+      "transition_in": "fade_black",
+      "xfade": {
+        "type": "fadeblack",
+        "dur": 0.26
+      },
+      "start": 55.74,
+      "end": 57.092
+    }
+  ],
+  "beats": [
+    {
+      "id": "b1",
+      "role": "hook",
+      "vo": "assets/audio/vo_b1.mp3",
+      "spoken": "Dopamine isn't pleasure. It's wanting.",
+      "raw_duration": 2.94,
+      "duration": 2.8,
+      "onset": 0.124,
+      "offset": 2.505,
+      "tempo": 1.05,
+      "start": 0.0
+    },
+    {
+      "id": "b2",
+      "role": "bridge",
+      "vo": "assets/audio/vo_b2.mp3",
+      "spoken": "And that one mix-up is exactly why you can't stop scrolling.",
+      "raw_duration": 4.44,
+      "duration": 4.229,
+      "onset": 0.229,
+      "offset": 3.971,
+      "tempo": 1.05,
+      "start": 2.68
+    },
+    {
+      "id": "b3",
+      "role": "open_loop",
+      "vo": "assets/audio/vo_b3.mp3",
+      "spoken": "Three ways your feed uses it. The third one's the trap.",
+      "raw_duration": 4.09,
+      "duration": 3.895,
+      "onset": 0.171,
+      "offset": 3.524,
+      "tempo": 1.05,
+      "start": 6.588
+    },
+    {
+      "id": "b4",
+      "role": "point_1",
+      "vo": "assets/audio/vo_b4.mp3",
+      "spoken": "One. Every swipe is a pull on a lever. Sometimes nothing. Sometimes gold. Your brain can't predict the reward, so it can't stop looking. That's a slot machine. You're holding it.",
+      "raw_duration": 12.36,
+      "duration": 11.771,
+      "onset": 0.162,
+      "offset": 11.448,
+      "tempo": 1.05,
+      "start": 10.204
+    },
+    {
+      "id": "b5",
+      "role": "point_2",
+      "vo": "assets/audio/vo_b5.mp3",
+      "spoken": "Two. Outrage isn't a bug in the algorithm. It's a feature in you. A threat feels far more important than a gift. Angrier post, longer you stay.",
+      "raw_duration": 11.17,
+      "duration": 10.638,
+      "onset": 0.114,
+      "offset": 10.39,
+      "tempo": 1.05,
+      "start": 21.576
+    },
+    {
+      "id": "b6",
+      "role": "point_3",
+      "vo": "assets/audio/vo_b6.mp3",
+      "spoken": "Three. Every unfinished story is a debt your brain wants paid. That's why just checking turns into an hour. The loop never closes. So neither do you.",
+      "raw_duration": 11.7,
+      "duration": 11.143,
+      "onset": 0.324,
+      "offset": 10.8,
+      "tempo": 1.05,
+      "start": 31.816
+    },
+    {
+      "id": "b7",
+      "role": "payoff",
+      "vo": "assets/audio/vo_b7.mp3",
+      "spoken": "Willpower was never going to work. You can't out-will a slot machine. But you can refuse to pull. Pick a number before you open the app. Three posts. Then stop.",
+      "raw_duration": 11.42,
+      "duration": 10.876,
+      "onset": 0.124,
+      "offset": 10.629,
+      "tempo": 1.05,
+      "start": 42.72
+    },
+    {
+      "id": "b8",
+      "role": "loop_cta",
+      "vo": "assets/audio/vo_b8.mp3",
+      "spoken": "That's why you're still here. Save this for the next time you catch yourself.",
+      "raw_duration": 4.26,
+      "duration": 4.057,
+      "onset": 0.124,
+      "offset": 3.714,
+      "tempo": 1.05,
+      "start": 53.356
+    }
+  ]
+}

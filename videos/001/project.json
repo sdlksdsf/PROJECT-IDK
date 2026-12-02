@@ -1,0 +1,229 @@
+{
+  "id": "001",
+  "title": "Dopamine Isn't Pleasure",
+  "platform": "youtube-shorts",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "vo_tempo": 1.05,
+  "beat_gap": 0.08,
+  "_design_notes": [
+    "WATCH framework: Win first 3s / Arc with open loops / Two tracks (mute-first) / Cash the promise / Hold the loop.",
+    "Frame 1 is the 3D gold title, so the hook lands on mute before a single word is spoken.",
+    "Every shot is 2-4s: a visual change on nearly every line, which is the pattern-interrupt cadence.",
+    "Points are numbered (1,2,3) so progress is visible; point 3 is teased in b3 to open a loop early.",
+    "b8 closes on 'still here', which loops back to the b1 hook about wanting - the rewatch trigger.",
+    "No invented statistics anywhere. Every claim maps to established behavioural research."
+  ],
+  "beats": [
+    {
+      "id": "b1",
+      "role": "hook",
+      "vo": "assets/audio/vo_b1.mp3",
+      "spoken": "Dopamine isn't pleasure. It's wanting.",
+      "shots": [
+        {
+          "src": "3dseq:assets/3d/title",
+          "motion": "none",
+          "dur": 2.2,
+          "sfx": "impact"
+        },
+        {
+          "src": "img:assets/raw/01_hook_face.png",
+          "motion": "zoom_in",
+          "sfx": "whoosh"
+        }
+      ]
+    },
+    {
+      "id": "b2",
+      "role": "bridge",
+      "vo": "assets/audio/vo_b2.mp3",
+      "spoken": "And that one mix-up is exactly why you can't stop scrolling.",
+      "shots": [
+        {
+          "src": "img:assets/raw/01_hook_face.png",
+          "motion": "zoom_in_slow",
+          "sfx": "none"
+        },
+        {
+          "src": "img:assets/raw/03_infinite_feed.png",
+          "motion": "pan_down",
+          "card": "WHY YOU CAN'T STOP",
+          "sfx": "whoosh"
+        }
+      ]
+    },
+    {
+      "id": "b3",
+      "role": "open_loop",
+      "vo": "assets/audio/vo_b3.mp3",
+      "spoken": "Three ways your feed uses it. The third one's the trap.",
+      "shots": [
+        {
+          "src": "img:assets/raw/03_infinite_feed.png",
+          "motion": "pan_up",
+          "card": "3 WAYS",
+          "sfx": "whoosh"
+        },
+        {
+          "src": "img:assets/raw/05_open_loop.png",
+          "motion": "zoom_in",
+          "card": "THE 3RD IS THE TRAP",
+          "sfx": "riser"
+        }
+      ]
+    },
+    {
+      "id": "b4",
+      "role": "point_1",
+      "vo": "assets/audio/vo_b4.mp3",
+      "spoken": "One. Every swipe is a pull on a lever. Sometimes nothing. Sometimes gold. Your brain can't predict the reward, so it can't stop looking. That's a slot machine. You're holding it.",
+      "shots": [
+        {
+          "src": "img:assets/raw/02_slot_lever.png",
+          "motion": "zoom_in",
+          "card": "1. THE SLOT MACHINE",
+          "sfx": "impact"
+        },
+        {
+          "src": "img:assets/raw/08_hand_on_lever.png",
+          "motion": "pan_up",
+          "sfx": "whoosh"
+        },
+        {
+          "src": "img:assets/raw/02_slot_lever.png",
+          "motion": "zoom_out",
+          "card": "SOMETIMES GOLD",
+          "sfx": "whoosh"
+        },
+        {
+          "src": "img:assets/raw/03_infinite_feed.png",
+          "motion": "pan_down",
+          "sfx": "whoosh"
+        }
+      ]
+    },
+    {
+      "id": "b5",
+      "role": "point_2",
+      "vo": "assets/audio/vo_b5.mp3",
+      "spoken": "Two. Outrage isn't a bug in the algorithm. It's a feature in you. A threat feels far more important than a gift. Angrier post, longer you stay.",
+      "shots": [
+        {
+          "src": "img:assets/raw/04_outrage_beacon.png",
+          "motion": "zoom_in",
+          "card": "2. NEGATIVITY BIAS",
+          "sfx": "impact"
+        },
+        {
+          "src": "img:assets/raw/01_hook_face.png",
+          "motion": "pan_down",
+          "card": "IT'S A FEATURE IN YOU",
+          "sfx": "whoosh"
+        },
+        {
+          "src": "img:assets/raw/04_outrage_beacon.png",
+          "motion": "zoom_in_hard",
+          "card": "THREAT > GIFT",
+          "sfx": "impact"
+        },
+        {
+          "src": "img:assets/raw/08_hand_on_lever.png",
+          "motion": "pan_left",
+          "sfx": "whoosh"
+        }
+      ]
+    },
+    {
+      "id": "b6",
+      "role": "point_3",
+      "vo": "assets/audio/vo_b6.mp3",
+      "spoken": "Three. Every unfinished story is a debt your brain wants paid. That's why just checking turns into an hour. The loop never closes. So neither do you.",
+      "shots": [
+        {
+          "src": "img:assets/raw/05_open_loop.png",
+          "motion": "zoom_in",
+          "card": "3. THE OPEN LOOP",
+          "sfx": "impact"
+        },
+        {
+          "src": "img:assets/raw/03_infinite_feed.png",
+          "motion": "pan_up",
+          "card": "JUST CHECKING",
+          "sfx": "whoosh"
+        },
+        {
+          "src": "img:assets/raw/05_open_loop.png",
+          "motion": "zoom_out",
+          "card": "THE LOOP NEVER CLOSES",
+          "sfx": "riser"
+        },
+        {
+          "src": "img:assets/raw/06_phone_down.png",
+          "motion": "pan_down",
+          "sfx": "none"
+        }
+      ]
+    },
+    {
+      "id": "b7",
+      "role": "payoff",
+      "vo": "assets/audio/vo_b7.mp3",
+      "spoken": "Willpower was never going to work. You can't out-will a slot machine. But you can refuse to pull. Pick a number before you open the app. Three posts. Then stop.",
+      "shots": [
+        {
+          "src": "img:assets/raw/08_hand_on_lever.png",
+          "motion": "zoom_in_slow",
+          "card": "WILLPOWER LOSES",
+          "sfx": "impact"
+        },
+        {
+          "src": "img:assets/raw/02_slot_lever.png",
+          "motion": "pan_right",
+          "sfx": "whoosh"
+        },
+        {
+          "src": "img:assets/raw/06_phone_down.png",
+          "motion": "zoom_in",
+          "card": "PICK A NUMBER",
+          "sfx": "impact"
+        },
+        {
+          "src": "img:assets/raw/07_calm_dawn.png",
+          "motion": "pan_up",
+          "card": "THREE POSTS. THEN STOP.",
+          "sfx": "whoosh"
+        }
+      ]
+    },
+    {
+      "id": "b8",
+      "role": "loop_cta",
+      "vo": "assets/audio/vo_b8.mp3",
+      "spoken": "That's why you're still here. Save this for the next time you catch yourself.",
+      "shots": [
+        {
+          "src": "img:assets/raw/01_hook_face.png",
+          "motion": "zoom_in_hard",
+          "card": "STILL HERE.",
+          "sfx": "impact"
+        },
+        {
+          "src": "img:assets/raw/07_calm_dawn.png",
+          "motion": "zoom_out",
+          "sfx": "none"
+        },
+        {
+          "src": "3dstill:assets/3d/title",
+          "motion": "none",
+          "card": "SAVE THIS",
+          "sfx": "riser",
+          "transition_in": "fade_black"
+        }
+      ]
+    }
+  ]
+}
